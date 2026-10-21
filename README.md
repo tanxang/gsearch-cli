@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-A small Linux-friendly CLI that opens Google Search results in your default browser.
+> A lightweight command-line tool for opening Google Search results in your default browser, with support for web, images, news, and maps.
 
 ## Features
 
