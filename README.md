@@ -1,5 +1,7 @@
 # gsearch
 
+[简体中文](README.zh-CN.md)
+
 A small Linux-friendly CLI that opens Google Search results in your default browser.
 
 ## Features
