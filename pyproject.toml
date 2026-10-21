@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gsearch-cli"
+version = "0.1.0"
+description = "Open Google Search results from the command line"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "gsearch-cli contributors" }]
+dependencies = []
+
+[project.scripts]
+gsearch = "gsearch_cli:main"
+
+[tool.setuptools]
+py-modules = ["gsearch_cli"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
